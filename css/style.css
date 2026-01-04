@@ -37,10 +37,10 @@ body{
   display:flex;
   align-items:center;
   padding:40px;
-  gap:20px;git init
-git add .
-git commit -m "Initial commit — Vevo homepage copy"
-git branch -M main
+  gap:20px
+
+
+
 }
 
 .left{
